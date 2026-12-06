@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.1] — 2026-12-06
+
+### Changed
+
+- The tab is more compact: smaller paddings and type scale, a 112×56 specimen
+  thumb instead of 148×74, and tighter card spacing, so all five matches and the
+  caveat fit on one screen of a 1280×800 window.
+
+### Fixed
+
+- The uploaded file's own name is shown in the tab instead of `image`.
+
 ## [0.1.0] — 2026-12-06
 
 First public release.

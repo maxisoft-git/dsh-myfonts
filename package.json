@@ -1,6 +1,6 @@
 {
   "name": "dsh-myfonts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Font identification from an image through the WhatTheFont service by Monotype: the myfonts_identify tool, the /font command, and a right-sidebar tab with upload and matches.",
   "license": "MIT",
