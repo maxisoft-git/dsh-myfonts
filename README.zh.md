@@ -3,7 +3,7 @@
 在 DeepSeek Harness 里直接从图片识别字体，使用 Monotype 的
 [WhatTheFont](https://www.myfonts.com/pages/whatthefont/) 服务——MyFonts 公开页面背后的同一个服务。不需要 API 密钥，不需要账号，也不需要给图片准备公网地址。
 
-![「字体」标签页：上传的横幅、两段文字区域、四个 MyFonts 字体家族及字样和置信度](assets/preview.png)
+![「字体」标签页：上传的横幅、两段文字区域、五个 MyFonts 字体家族及字样和置信度](assets/preview.png)
 
 ## 功能
 

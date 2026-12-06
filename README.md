@@ -5,7 +5,7 @@ Identify a font from an image inside DeepSeek Harness, through the
 the same service behind the public MyFonts page. No API key, no account, no
 public URL for the image.
 
-![The Fonts tab: an uploaded banner, two text regions, four MyFonts families with specimen renders and confidence badges](assets/preview.png)
+![The Fonts tab: an uploaded banner, two text regions, five MyFonts families with specimen renders and confidence badges](assets/preview.png)
 
 ## What it adds
 
