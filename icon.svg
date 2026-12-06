@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Font identification">
+  <rect x="1" y="1" width="34" height="34" rx="9" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+  <path fill-rule="evenodd" d="M9.6 27.4 15.9 9h4.6l6.3 18.4h-4.6l-1.15-3.7h-6.3l-1.15 3.7Zm7.15-7.25h3.1l-1.55-5.05Z" fill="#111827"/>
+  <circle cx="27.4" cy="9.4" r="2.5" fill="#0b69ff"/>
+  <path d="M7.6 30.2h20.8" stroke="#111827" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

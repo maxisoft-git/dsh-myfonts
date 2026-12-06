@@ -1,0 +1,75 @@
+{
+  "name": "dsh-myfonts",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Font identification from an image through the WhatTheFont service by Monotype: the myfonts_identify tool, the /font command, and a right-sidebar tab with upload and matches.",
+  "license": "MIT",
+  "author": {
+    "name": "maxisoft-git",
+    "url": "https://github.com/maxisoft-git"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxisoft-git/dsh-myfonts.git"
+  },
+  "homepage": "https://github.com/maxisoft-git/dsh-myfonts#readme",
+  "bugs": {
+    "url": "https://github.com/maxisoft-git/dsh-myfonts/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "fonts",
+    "font-identification",
+    "whatthefont",
+    "myfonts",
+    "typography"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node scripts/smoke.mjs",
+    "test:live": "node scripts/live.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}

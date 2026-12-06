@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MyFonts",
+    "description": "通过 Monotype 的 WhatTheFont 从图片识别字体：`myfonts_identify` 工具、`/font` 命令，以及右侧栏的「字体」标签页（上传、文字区域与匹配结果）。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

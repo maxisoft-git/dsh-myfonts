@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MyFonts",
+    "description": "Identify a font from an image through WhatTheFont by Monotype: the `myfonts_identify` tool, the `/font` command, and the «Fonts» tab in the right sidebar with upload, text regions and matches.",
+    "detail": "docs/DETAIL.md"
+  }
+}

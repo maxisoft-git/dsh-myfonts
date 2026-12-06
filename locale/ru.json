@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MyFonts",
+    "description": "Определяет шрифт по картинке через WhatTheFont от Monotype: инструмент `myfonts_identify`, команда `/font` и вкладка «Шрифты» в правом сайдбаре с загрузкой, текстовыми областями и совпадениями.",
+    "detail": "docs/DETAIL.ru.md"
+  }
+}
